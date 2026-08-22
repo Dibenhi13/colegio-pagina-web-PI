@@ -10,7 +10,10 @@ if(!isset($_SESSION["rol"]) || $_SESSION["rol"] != "director"){
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Panel Administrador</title>
+        <link rel="stylesheet" href="css/panel.css">
     </head>
     <body>
         <div class="container">
@@ -21,7 +24,7 @@ if(!isset($_SESSION["rol"]) || $_SESSION["rol"] != "director"){
                     <li><a href="agregar_grupo.php">Agregar Grupo</a></li>
                     <li><a href="agregar_alumno.php">Agregar Alumno</a></li>
                     <li><a href="agrega_usuario.php">Agregar Usuario</a></li>
-                    <li><a href="cerrar_sesion.php">Cerrar Sesion</a></li><!--PENDIENTE-->
+                    <li><a href="logout.php">Cerrar Sesion</a></li><!--PENDIENTE-->
                 </ul>   
         </div>
     </body>

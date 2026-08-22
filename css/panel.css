@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 50px 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2f7;
+    color: #1f2937;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+.container::before {
+    content: "ADMINISTRACIÓN ESCOLAR";
+    display: block;
+    margin-bottom: 10px;
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #173f73;
+    font-size: 30px;
+}
+
+p {
+    margin-bottom: 35px;
+    color: #64748b;
+    font-size: 15px;
+}
+
+p strong {
+    color: #1f2937;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    padding: 0;
+    list-style: none;
+}
+
+.menu li {
+    width: 100%;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    min-height: 90px;
+    padding: 22px;
+    color: #173f73;
+    background-color: #f8fafc;
+    border: 1px solid #dbe2ea;
+    border-left: 5px solid #173f73;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    background-color: #edf3fa;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.menu li:last-child {
+    grid-column: 1 / -1;
+}
+
+.menu li:last-child a {
+    min-height: 55px;
+    justify-content: center;
+    color: #b42318;
+    background-color: #fff7f7;
+    border: 1px solid #fecaca;
+    border-left: 5px solid #b42318;
+}
+
+.menu li:last-child a:hover {
+    background-color: #fff1f2;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    .container {
+        padding: 25px;
+    }
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    .menu li:last-child {
+        grid-column: auto;
+    }
+}
